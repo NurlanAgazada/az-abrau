@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: Arno;
+    src: url(../public/fonts/Arno\ Pro.otf);
+}
+
+@theme{
+    --font-arno:Arno;
+}
+html{
+    cursor: url("../public/cursor.ico"),default !important;
+}
+
+body{
+    scrollbar-width: none;
+    background-color: #F4E5D4;
+    cursor: url("../public/cursor.ico"),default !important;
+}
+
+.swiper-button-prev,.swiper-button-next{
+color: #D2AA67 !important;
+
+  
+}
+
+
